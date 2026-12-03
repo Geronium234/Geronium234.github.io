@@ -1,12 +1,3 @@
-<!--
-  projects/index.html — Jayden Gero Portfolio
-  All three projects on one page.
-  Each project has an anchor ID — flip cards on index.html
-  link directly to each one:
-    projects/index.html#detective-in-distress
-    projects/index.html#kaboom
-    projects/index.html#skyrise-frictionless-ascent
--->
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
 <head>
@@ -37,9 +28,6 @@
 </head>
 <body>
 
-<!-- ════════════════════════════════════
-     NAVBAR
-════════════════════════════════════ -->
 <nav class="navbar navbar-expand-md fixed-top" id="mainNav">
   <div class="container">
     <a class="navbar-brand" href="../index.html">JG<span class="accent">.</span></a>
@@ -68,9 +56,6 @@
 </nav>
 
 
-<!-- ════════════════════════════════════
-     PAGE HEADER
-════════════════════════════════════ -->
 <header class="page-header">
   <div class="container">
     <nav aria-label="breadcrumb" class="mb-3">
@@ -88,13 +73,9 @@
 </header>
 
 
-<!-- ════════════════════════════════════
-     LAYOUT: SIDEBAR + MAIN
-════════════════════════════════════ -->
 <div class="container">
   <div class="projects-layout">
 
-    <!-- ── SIDEBAR ───────────────────── -->
     <aside class="projects-sidebar">
       <a href="../index.html" class="sidebar-back">
         <i class="bi bi-arrow-left"></i> Back to Home
@@ -105,21 +86,12 @@
         <li><a href="#detective-in-distress">Detective in Distress</a></li>
         <li><a href="#kaboom">Kaboom</a></li>
         <li><a href="#skyrise-frictionless-ascent">Skyrise Frictionless Ascent</a></li>
-        <!--
-          TO ADD A NEW PROJECT:
-          1. <li><a href="#your-anchor-id">Title</a></li> here
-          2. Add a matching <article id="your-anchor-id"> in main below
-        -->
+        <li><a href="#velumis">Velumis</a></li>
       </ul>
     </aside>
 
-
-    <!-- ── MAIN CONTENT ──────────────── -->
     <main class="projects-main">
 
-      <!-- ══════════════════════════════
-           PROJECT 1 — Detective in Distress
-      ══════════════════════════════ -->
       <article class="project-entry" id="detective-in-distress">
 
         <div class="section-label">// 01</div>
@@ -130,7 +102,6 @@
           <span class="tag">C#</span>
         </div>
 
-        <!-- Video display for Detective in Distress -->
         <video
           src="../assets/DIDDisplay.mp4"
           alt="Detective in Distress gameplay"
@@ -146,7 +117,6 @@
             <p>
               Detective in Distress is a 2D visual novel where players take on the role of a
               detective trying to solve a missing person case by travelling to different times.
-              <!-- Expand: full premise, target audience, whether solo/team/jam, release platform -->
             </p>
 
             <h4>My Role</h4>
@@ -167,18 +137,12 @@
 
             <h4>Challenges &amp; Solutions</h4>
             <p>
-              <!-- Replace with a real challenge + how you solved it. Example:
-              "The dialogue system needed to support mid-sentence pauses and portrait swaps
-              simultaneously. I solved this with a coroutine-based event queue so art and
-              text stayed in sync without race conditions." -->
               One of the biggest challenges in this project was expanding my own knoladge of what I could do. I had a lot of ideas for this project that I didnt know how to implement 
               and I was worried that I wouldnt be able to bring my vision to life. However, I found that with a bit of research and a lot of trial and error, I was able to make our vision of the game come to life and it felt great.
             </p>
 
             <h4>What I Learned</h4>
             <p>
-              <!-- Replace with real takeaways: a Unity API mastered, a team lesson,
-              what you'd do differently. -->
               I learned how it felt to actually work as a team. I had worked on group projects before but this was the first time that I had sat down in a room with my teammates for hours and talked about diffrent ideas. Seeing little pieces of everyones perspective come together to create the end result felt sureal and I cant wait to work on more projects with other people in the future.
             </p>
 
@@ -192,21 +156,12 @@
             <dt>Team Size</dt>  <dd>4 person team</dd>
             <dt>Year</dt>       <dd>2025</dd>
             <dt>Status</dt>     <dd>Completed</dd>
-            <!--
-              <dt>Play</dt>
-              <dd><a href="https://yourname.itch.io/did" target="_blank">itch.io ↗</a></dd>
-              <dt>Code</dt>
-              <dd><a href="https://github.com/..." target="_blank">GitHub ↗</a></dd>
-            -->
           </dl>
         </div>
 
       </article>
 
 
-      <!-- ══════════════════════════════
-           PROJECT 2 — Kaboom
-      ══════════════════════════════ -->
       <article class="project-entry" id="kaboom">
 
         <div class="section-label">// 02</div>
@@ -217,7 +172,6 @@
           <span class="tag">GDScript</span>
         </div>
 
-        <!-- Video display for Kaboom -->
         <video
           src="../assets/KaboomDisplay.mp4"
           alt="Kaboom gameplay"
@@ -234,7 +188,6 @@
               A personal project my friend and I built in Godot. Kaboom is a 3D FPS built around
               the idea of combining different bullets from other weapons. We made an intro level
               to showcase the mechanic.
-              <!-- Expand: what inspired the idea, scope, whether publicly playable -->
             </p>
 
             <h4>My Role</h4>
@@ -256,25 +209,16 @@
 
             <h4>The Bullet Combination Mechanic</h4>
             <p>
-              <!-- Describe how it actually works technically. This is the standout feature —
-              give it the most detail. Example:
-              "Players hold both fire buttons simultaneously; the system detects which projectile
-              types are active, looks up a combination table, and spawns a merged projectile
-              with combined stats and a new visual effect." -->
               We created the bullet combination mechanic by having the player have the weapon they wanted the bullet from equipped and then pressing the f button to select the weapon they wanted the bullet from. Then they swapped to the weapon they wanted the bullet in and pressed the f button to fire the combine the bullet to that weapon. Then when the user fires the weapon, the combined bullet is spawned.
             </p>
 
             <h4>Challenges &amp; Solutions</h4>
             <p>
-              <!-- E.g.: Godot 4 physics edge cases, balancing the mechanic feel,
-              collaborating on a shared GDScript codebase. -->
               Learning how to create an inventory was very challenging. I used tutorials to learn how to create one and then created animations to go along with the weapon swapping.
             </p>
 
             <h4>What I Learned</h4>
             <p>
-              <!-- E.g.: first time in Godot 4, GDScript workflow, 3D level design,
-              version control with a partner. -->
               This being my first time using Godot 4, I learned a lot and using a new system was 
             </p>
 
@@ -288,21 +232,12 @@
             <dt>Team Size</dt>  <dd>2 (personal project)</dd>
             <dt>Year</dt>       <dd>2024</dd>
             <dt>Status</dt>     <dd>Finished</dd>
-            <!--
-              <dt>Play</dt>
-              <dd><a href="https://yourname.itch.io/kaboom" target="_blank">itch.io ↗</a></dd>
-              <dt>Code</dt>
-              <dd><a href="https://github.com/..." target="_blank">GitHub ↗</a></dd>
-            -->
           </dl>
         </div>
 
       </article>
 
 
-      <!-- ══════════════════════════════
-           PROJECT 3 — Skyrise Frictionless Ascent
-      ══════════════════════════════ -->
       <article class="project-entry" id="skyrise-frictionless-ascent">
 
         <div class="section-label">// 03</div>
@@ -313,7 +248,6 @@
           <span class="tag">Vertical Platformer</span>
         </div>
 
-        <!-- Video display for Skyrise Frictionless Ascent -->
         <video
           src="../assets/SkyiseDisplay.mp4"
           alt="Skyrise Frictionless Ascent gameplay"
@@ -330,8 +264,6 @@
               Skyrise Frictionless Ascent is a vertical platformer where players control a character
               with no friction, making movement and momentum the key to navigating the level. I was
               responsible for creating everything in this project.
-              <!-- Expand: full premise, what makes the frictionless mechanic unique,
-              whether this was a jam entry or personal project -->
             </p>
 
             <h4>My Role</h4>
@@ -357,24 +289,16 @@
 
             <h4>The Frictionless Movement System</h4>
             <p>
-              <!-- Describe how the physics actually work. Example:
-              "Rather than zeroing horizontal velocity each frame, the character controller
-              accumulates velocity with no drag on the ground, meaning the player must use
-              walls and jumps to redirect momentum rather than stopping and repositioning." -->
               The movement in Skyrise is built to be very restrictive and to an extent frustrating, but that is intentional. The player has a lot less control over the character than in a traditional platformer as they cant move while in the air and cant stop their momentum very easliy while on the ground. This creates a unique challenge for the player as they have to learn how to use the momentum to their advantage and to navigate the level rather than relying on precise control.
             </p>
 
             <h4>Challenges &amp; Solutions</h4>
             <p>
-              <!-- E.g.: making the lack of friction feel fun not frustrating,
-              tuning the level difficulty curve, Unity physics gotchas. -->
               The biggest challenge by a long shot was creating the art for the game. I have never done pixel art before and it was very difficult as art isnt something I have a lot of experience with. It was a lot of trial and error but it was fun to learn a new skill and to see the game come together visually after creating the mechanics first.
             </p>
 
             <h4>What I Learned</h4>
             <p>
-              <!-- E.g.: full solo dev pipeline, Unity physics system depth,
-              game feel / juice, audio implementation. -->
               I learned a lot about the full game development pipeline by doing this project solo. It significantly helped me when going into my group projects as I have a better understanding of how all the different aspects of game development come together and how to communicate with my teammates about different areas of development.
             </p>
 
@@ -388,15 +312,59 @@
             <dt>Team Size</dt>  <dd>1 (solo)</dd>
             <dt>Year</dt>       <dd>2024</dd>
             <dt>Status</dt>     <dd>Completed</dd>
-            <!--
-              <dt>Play</dt>
-              <dd><a href="https://yourname.itch.io/skyrise" target="_blank">itch.io ↗</a></dd>
-              <dt>Code</dt>
-              <dd><a href="https://github.com/..." target="_blank">GitHub ↗</a></dd>
-            -->
           </dl>
         </div>
 
+      </article>
+
+      <article class="project-entry" id="velumis">
+        <div class="section-label">// 04</div>
+        <h2 class="project-entry-title">Velumis</h2>
+        <div class="d-flex flex-wrap gap-2 mb-2">
+          <span class="tag">Unreal Engine</span>
+          <span class="tag">3D</span>
+          <span class="tag">Blueprints</span>
+        </div>
+
+        <img
+          src="../assets/VelumisDisplay.png"
+          alt="Velumis game"
+          class="project-entry-img"
+        />
+        <video
+          src="../assets/Velumis%20Gameplay.mp4"
+          aria-label="Velumis gameplay"
+          class="project-entry-img"
+          controls
+          preload="metadata"
+        ></video>
+
+        <div class="project-entry-body">
+          <div class="project-entry-prose">
+            <h4>Overview</h4>
+            <p>Velumis is a 3D game built with Unreal Engine, where you are trapped in a facility and must navigate through various challenges to escape.</p>
+
+            <h4>My Role</h4>
+            <p>As a solo developer, I was responsible for all aspects of the game's development, including design, programming, and asset creation.</p>
+
+            <h4>Challenges &amp; Solutions</h4>
+            <p>I was newer to blueprints and unreal engine in general going into this project, which presented a significant learning curve. I had to rely heavily on tutorials and documentation to overcome these new challenges. A lot of things took a lot longer and could be frustating at times due to how bluprints works compared to traditional coding.</p>
+
+            <h4>What I Learned</h4>
+            <p>
+            <p>Through this project, I gained valuable experience in using Unreal Engine, working with blueprints, and more experience in developing 3D games from scratch. Blueprints is a whole diffrent world from traditional coding, and it taught me how to think visually and structurally about game logic.</p>
+          </div>
+
+          <dl class="project-meta">
+            <dt>Engine</dt>     <dd>Unreal Engine</dd>
+            <dt>Language</dt>   <dd>Blueprints</dd>
+            <dt>Genre</dt>      <dd>3D puzzle/survival</dd>
+            <dt>My Role</dt>    <dd>Solo Developer</dd>
+            <dt>Team Size</dt>  <dd>1 (solo)</dd>
+            <dt>Year</dt>       <dd>2026</dd>
+            <dt>Status</dt>     <dd>Tutorial only</dd>
+          </dl>
+        </div>
       </article>
 
     </main>
@@ -404,9 +372,6 @@
 </div>
 
 
-<!-- ════════════════════════════════════
-     FOOTER
-════════════════════════════════════ -->
 <footer class="site-footer">
   <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
     <span class="footer-brand">JG<span class="accent">.</span></span>
@@ -423,7 +388,6 @@
 <script>
   document.getElementById('footerYear').textContent = new Date().getFullYear();
 
-  // Theme — reads/writes the same localStorage key as index.html
   const html = document.documentElement;
   const savedTheme = localStorage.getItem('theme') || 'dark';
   html.setAttribute('data-theme', savedTheme);
@@ -438,12 +402,10 @@
       next === 'dark' ? 'bi bi-moon-fill' : 'bi bi-sun-fill';
   });
 
-  // Navbar shrink on scroll
   window.addEventListener('scroll', () => {
     document.getElementById('mainNav').classList.toggle('scrolled', window.scrollY > 60);
   });
 
-  // Sidebar active link — highlights as you scroll through each project
   document.querySelectorAll('.project-entry').forEach(entry => {
     new IntersectionObserver(([obs]) => {
       if (obs.isIntersecting) {
